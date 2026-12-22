@@ -1,0 +1,5 @@
+{
+  "name": "if-my-pc-dies",
+  "owner": { "name": "if-my-pc-dies contributors" },
+  "plugins": [{ "name": "if-my-pc-dies", "source": "./", "description": "If your PC died tonight, what would you lose?" }]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "if-my-pc-dies",
+  "version": "0.1.0",
+  "description": "If your PC died tonight, what would you lose? Lists what has no other copy.",
+  "license": "MIT",
+  "keywords": ["windows", "backup", "git", "data-loss", "agent-skill"]
+}
