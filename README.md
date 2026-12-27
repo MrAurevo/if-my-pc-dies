@@ -52,3 +52,10 @@ python skills\if-my-pc-dies\scripts\if_my_pc_dies.py
 - It is not a backup tool: it tells you what needs one.
 
 How it decides: [docs/design.md](docs/design.md). Tests: `python tests/test_if_my_pc_dies.py`. License: MIT.
+
+## Disclaimer
+
+> [!IMPORTANT]
+> **Provided as is, without warranty of any kind.** You use it at your own risk. To the extent permitted by law, the author is not liable for any damage or loss of data.
+>
+> **The only official source is [this repository](https://github.com/MrAurevo/if-my-pc-dies).** The author is not responsible for copies, modified versions or downloads offered anywhere else.
