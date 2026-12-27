@@ -30,7 +30,7 @@ PERSONAL FOLDERS OUTSIDE ANY CLOUD FOLDER (1)
 Needs Windows 10/11, Python 3.10+ and Git. Claude Code:
 
 ```text
-/plugin marketplace add Mr-Aurevo-X/if-my-pc-dies
+/plugin marketplace add MrAurevo/if-my-pc-dies
 /plugin install if-my-pc-dies@if-my-pc-dies
 ```
 
